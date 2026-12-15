@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'feed_screen.dart';
+import 'login_screen.dart';
 import '../services/auth_service.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -28,6 +29,7 @@ class HomeScreen extends StatelessWidget {
           ],
           bottom: const TabBar(
             isScrollable: true,
+            indicatorColor: Color(0xFFFF2D55),
             tabs: [
               Tab(text: '推荐'),
               Tab(text: 'JAV'),
